@@ -3,7 +3,7 @@ from agent import ModelBasedAgent#Lab03
 
 def run_grid_hunt():
     env = GridHuntGame()
-    agent = ModelBasedAgent()#Lab03
+    agent = ModelBasedAgent()#Lab03 task here
 
     print("=== Model-Based Agent Simulation Started ===")
 
