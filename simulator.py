@@ -3,7 +3,7 @@ from agent import ModelBasedAgent#Lab03
 
 def run_grid_hunt():
     env = GridHuntGame()
-    agent = ModelBasedAgent()#Lab03 task here
+    agent = ModelBasedAgent()#Lab03 task
 
     print("=== Model-Based Agent Simulation Started ===")
 
@@ -18,7 +18,7 @@ def run_grid_hunt():
         env.execute_action(agent, action)
 
         print(f"Score: {env.score} | Steps: {env.steps}")
-        print("--------------------")
+        print("-------------------------")
 
     print(f"\nGame Over! Final Score: {env.score} after {env.steps} steps.")
 
